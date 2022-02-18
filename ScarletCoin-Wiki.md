@@ -114,6 +114,8 @@ And it will look like this:
 
 ## Mining
 
+### Miner side
+
 The miner will try to generate a SHA256 hash that starts with (for now) four zeroes.
 
 To do that, it will make a random multiplication between two big numbers, encode it and make it hex.
