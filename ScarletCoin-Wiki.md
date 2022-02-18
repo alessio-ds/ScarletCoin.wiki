@@ -1,5 +1,14 @@
 # Welcome to the ScarletCoin wiki!
 
+Check the index to quickly find what you need:
+
+* [Generate new address](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#generate-new-address)
+* [Request a refresh](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#request-a-refresh)
+* [Sending ScarletCoins](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#sending-scarletcoins)
+* [Import an existing address](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#import-an-existing-address)
+* [Check TXID](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#check-txid)
+* [Mining](https://github.com/alessio-ds/ScarletCoin/wiki/ScarletCoin-Wiki#mining)
+
 ## Generate new address
 
 ### Wallet side
